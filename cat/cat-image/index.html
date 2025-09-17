@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat</title>
+    <style>
+        .container{
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+        .cat-images{
+            width:100px;
+            height: 100px;
+            margin-top: 10px;
+        }
+        .cat{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50px;
+        }
+        .oliver{
+            font-size: 18px;
+            font-weight: bold;
+            font-family: Arial;
+            margin-bottom: 0;
+        }
+        p{
+            font-family: Arial;
+        }
+        .the-cat{
+            font-size: 16px;
+            margin-top: 10px;  
+            margin-bottom: 0;
+            color: rgb(92, 92, 92);
+        }
+        .popular{
+            font-size: 15px;
+            margin-top: 10px;
+            color: rgb(92, 92, 92);
+        }
+        .btn{
+            background-color: rgb(15, 124, 214);
+            border: none;
+            font-size: 17px;
+            padding-left: 18px;
+            padding-right: 18px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            border-radius: 8px;
+            margin-left: 1000px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        .btn:hover{
+            opacity: 0.7;
+        }
+        .btn:active{
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="container">
+        <div class="cat-images">
+            <img class="cat" src="./images.jpg" alt="cat">
+        </div>
+        <div class="para-container">
+            <p class="oliver">Oliver</p>
+            <p class="the-cat">the cat</p>
+            <p class="popular">Popular</p>
+        </div>
+        <button class="btn">Follow</button>
+    </div>
+
+    <div class="container">
+        <div class="cat-images">
+            <img class="cat" src="./download.jpg" alt="cat">
+        </div>
+        <div class="para-container">
+            <p class="oliver">Sweeti</p>
+            <p class="the-cat">the cat</p>
+            <p class="popular">Popular</p>
+        </div>
+        <button class="btn">Follow</button>
+    </div>
+
+    <div class="container">
+        <div class="cat-images">
+            <img class="cat" src="./images.jpg" alt="cat">
+        </div>
+        <div class="para-container">
+            <p class="oliver">Jacku</p>
+            <p class="the-cat">the cat</p>
+            <p class="popular">Popular</p>
+        </div>
+        <button class="btn">Follow</button>
+    </div>
+    </div>
+</body>
+</html>

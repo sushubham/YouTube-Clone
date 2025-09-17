@@ -1,0 +1,22 @@
+ img{
+            vertical-align:baseline;
+    }
+        .img1{
+            width: 200px;
+            border-radius: 10px;
+            margin-right: 20px;
+        }
+        .img2{
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+
+        }
+        .img3{
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-top: 50px;
+            margin-left: 20px;
+        }

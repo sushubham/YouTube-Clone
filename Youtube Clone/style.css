@@ -1,0 +1,113 @@
+body{
+    margin: 0;
+}
+
+.whole{
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   row-gap:40px;
+   column-gap: 20px;
+}
+
+@media(max-width:750px)
+{
+    .whole{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .sidebar-menu{
+        opacity: 0;
+    }
+    .video-timeline{
+        margin-top: 163px;
+    }
+}
+
+
+@media(max-width:650px)
+{
+    .whole{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .sidebar-menu{
+        opacity: 0;
+    }
+}
+@media(min-width:1000px)
+{
+    .whole{
+        display: grid;
+        grid-template-columns: 1fr fr 1fr 1fr;
+    }
+}
+.sidebar-menu{
+    z-index: 200;
+}
+p{
+     font-family: "Roboto", sans-serif;
+}
+
+.container img{
+    width: 100%; 
+}
+.video-info{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.logo-image-container img{
+    width: 40px;
+    border-radius: 50px;
+    margin-top: 15px;
+}
+
+.logo-img{
+    width: 100%;
+}
+.para-container{
+    width: 100%;
+    margin-top: 0;
+}
+
+.video-title{
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.channel-name{
+    font-size: 14px;
+    color: rgb(92, 92, 92);
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+
+.video-stats{
+    font-size: 14px;
+    color: rgb(92, 92, 92);
+    margin-top: 8px;
+}
+
+.sidebar-link{
+    width: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.sidebar-link div{
+    font-size: 10px;
+    font-family: Roboto, Arial;
+    margin-top: 6px;
+}
+
+.sidebar-link:hover{
+    opacity: 0.7;
+    background-color: rgb(255, 244, 244);
+}
+
+.sidebar-link:active{
+    opacity: 0.4;
+}

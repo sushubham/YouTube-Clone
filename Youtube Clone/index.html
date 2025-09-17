@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Youtube</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+
+      body{
+        padding-top: 80px;
+        margin-left: 90px;
+        margin-right: 30px;
+        background-color: rgb(243, 243, 243);
+      }
+      .pre-mains{
+        height: 55px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        position: fixed;
+        top:0;
+        left: 0;
+        right: 0;
+        background-color: white;
+        border-bottom-width: 1px;
+        border-bottom-style: solid;
+        border-bottom-color: rgb(233, 231, 231);
+      }
+
+      .left-section{
+        display: flex;
+        align-items:center;;
+      }
+    
+    .hamburger-menu{
+      height: 24px;
+      margin-left: 20px;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+    .youtube-logo{
+      height: 24px;
+    }
+
+    .middle-section{
+        display: flex;
+        flex: 1;
+        margin-left: 70px;
+        margin-right: 30px;
+        max-width: 550px;
+        align-items: center;
+    }
+    .search-bar:focus{
+      outline: none;
+    }
+    .search-bar{
+      font-family: Roboto, Arial;
+      display: flex;
+      flex: 1;
+      height: 40px;
+      border-radius: 2px;
+      border-width: 1px;
+      box-shadow: inset 1px 1px rgb(0, 0, 0, 0.15);
+      font-size: 15px;
+      padding-left: 20px;
+      width: 0; /*Shrink upto 0 width*/
+    }
+    .search-icon{
+      width: 60px;
+      height: 44px;
+      margin-left: -1px;
+      border-radius: 2px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: rgb(92, 92, 92);
+      cursor: pointer;
+    }
+    .search-bar::placeholder{
+      padding-left: 10px;
+    }
+    .search-voice-icon{
+      width: 44px;
+      height: 44px;
+      margin-left: 24px;
+      border-radius: 22px;
+      border-width: 0;
+      cursor: pointer;
+    }
+    .voice-logo{
+      height: 22px;
+      padding-top: 6px;
+    }
+    .search-logo{
+      height: 22px;
+    }
+    .right-section{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 180px;
+      margin-right: 20px;
+      flex-shrink: 0; /*don't shrink*/
+    }
+    .upload{
+      height: 25px;
+      cursor: pointer;
+    }
+    .youtube-app{
+      height: 25px;
+      cursor: pointer;
+    }
+    .notification{
+      height: 22px;
+      cursor: pointer;
+    }
+    .my-channel{
+      height: 32px;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+    .sidebar-menu{
+      background-color: white;
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      top: 55px;
+      width: 72px;
+      border-right-width: 1px;
+      border-right-color:  rgb(233, 231, 231);
+      border-right-style: solid;
+      opacity: 0.7;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-around;
+    }
+    .sidebar-menu img{
+      width: 25px;
+      height: 25px;
+    }
+    .container{
+      position: relative;
+    }
+
+    .video-timeline{
+      background-color: black;
+      position: absolute;
+      bottom: 135px;
+      right: 5px;
+      color: white;
+      font-size: 14px;
+      font-family: Roboto,Arial;
+      padding: 4px;
+      border-radius: 2px;
+    }
+    .pre-mains{
+      z-index: 1;
+    }
+    .notification-container{
+      position: relative;
+    }
+    .notification-count{
+      position: absolute;
+      top:-5px;
+      right: -6px;
+      font-size: 10px;
+      font-family: Roboto, Arial;
+      background-color: red;
+      color: white;
+      padding-left: 6px;
+      padding-right: 6px;
+      padding-top: 2px;
+      padding-bottom: 2px;
+      border-radius: 10px;
+
+    }
+    </style>
+  </head>
+  <body>
+    <div class="pre-mains">
+      <div class="left-section">
+        <img src="./icons/hamburger-menu.svg" alt="hamburger" class="hamburger-menu">
+        <img src="./icons/youtube-logo.svg" alt="youtube" class="youtube-logo">
+      </div>
+      <div class="middle-section">
+        <input type="text" placeholder="Search" class="search-bar">
+        <button class="search-icon">
+          <img class="search-logo" src="./icons/search.svg" alt="search">
+        </button>
+        <button class="search-voice-icon">
+          <img class="voice-logo" src="./icons/voice-search-icon.svg" alt="voice-search">
+        </button>
+      </div>
+      <div class="right-section">
+        <img src="./icons/upload.svg" alt="upload" class="upload">
+        <img src="./icons/youtube-apps.svg" alt="app" class="youtube-app">
+        <div class="notification-container">
+          <img src="./icons/notifications.svg" alt="notifications" class="notification">
+          <div class="notification-count">3</div>
+        </div>
+        <img src="./icons/channels4_profile.jpg" alt="my-channel" class="my-channel">
+      </div>
+    </div>
+    <div class="sidebar-menu">
+        <div class="sidebar-link">
+          <img src="./sidebar-icons/home.svg" alt="home" class="home-logo">
+          <div class="home">Home</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="./sidebar-icons/explore.svg" alt="explore" class="explore-logo">
+           <div class="explore">Explore</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="./sidebar-icons/subscriptions.svg" alt="subscriptions" class="subscriptions-logo">
+          <div class="subs">Subscriptions</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="./sidebar-icons/originals.svg" alt="subscriptions" class="subscriptions-logo">
+          <div class="originals">Originals</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="./sidebar-icons/library.svg" alt="library" class="library-logo">
+          <div class="libary">Library</div>
+        </div>
+      </div>
+    <div class="whole">
+      <div class="main-container">
+        <div class="container">
+          <img src="./Youtube-image/sunder-pichai.webp" alt="sundar" />
+          <div class="video-timeline">14:20</div>
+          <div class="video-info">
+            <div class="logo-image-container">
+              <img
+                class="logo-img"
+                src="./Youtube-image/channel-1.jpeg"
+                alt="channel-logo"
+              />
+            </div>
+            <div class="para-container">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="channel-name">Marques Brownlee</p>
+              <p class="video-stats">3.4M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="main-container">
+        <div class="container">
+          <img src="./Youtube-image/img2.webp" alt="friend" />
+          <div class="video-timeline">14:20</div>
+          <div class="video-info">
+            <div class="logo-image-container">
+              <img
+                class="logo-img"
+                src="./Youtube-image/img3.jpeg"
+                alt="channel-logo"
+              />
+            </div>
+            <div class="para-container">
+              <p class="video-title">Try Not To Laugh Challenge #9</p>
+              <p class="channel-name">Markiplier</p>
+              <p class="video-stats">19M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="main-container">
+        <div class="container">
+          <img src="./Youtube-image/sunder-pichai.webp" alt="sundar" />
+          <div class="video-timeline">14:20</div>
+          <div class="video-info">
+            <div class="logo-image-container">
+              <img
+                class="logo-img"
+                src="./Youtube-image/channel-1.jpeg"
+                alt="channel-logo"
+              />
+            </div>
+            <div class="para-container">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="channel-name">Marques Brownlee</p>
+              <p class="video-stats">3.4M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="main-container">
+        <div class="container">
+          <img src="./Youtube-image/sunder-pichai.webp" alt="sundar" />
+          <div class="video-timeline">14:20</div>
+          <div class="video-info">
+            <div class="logo-image-container">
+              <img
+                class="logo-img"
+                src="./Youtube-image/channel-1.jpeg"
+                alt="channel-logo"
+              />
+            </div>
+            <div class="para-container">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="channel-name">Marques Brownlee</p>
+              <p class="video-stats">3.4M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="main-container">
+        <div class="container">
+          <img src="./Youtube-image/sunder-pichai.webp" alt="sundar" />
+          <div class="video-timeline">14:20</div>
+          <div class="video-info">
+            <div class="logo-image-container">
+              <img
+                class="logo-img"
+                src="./Youtube-image/channel-1.jpeg"
+                alt="channel-logo"
+              />
+            </div>
+            <div class="para-container">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="channel-name">Marques Brownlee</p>
+              <p class="video-stats">3.4M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="main-container">
+        <div class="container">
+          <img src="/thumbnail-girl.webp" alt="sundar" />
+          <div class="video-timeline">14:20</div>
+          <div class="video-info">
+            <div class="logo-image-container">
+              <img
+                class="logo-img"
+                src="/girl-logo.jpeg"
+                alt="channel-logo"
+              />
+            </div>
+            <div class="para-container">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="channel-name">Marques Brownlee</p>
+              <p class="video-stats">3.4M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="main-container">
+        <div class="container">
+          <img src="/math-thum.webp" alt="sundar" />
+          <div class="video-timeline">14:20</div>
+          <div class="video-info">
+            <div class="logo-image-container">
+              <img
+                class="logo-img"
+                src="/logo-math.jpeg"
+                alt="channel-logo"
+              />
+            </div>
+            <div class="para-container">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="channel-name">Marques Brownlee</p>
+              <p class="video-stats">3.4M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="main-container">
+        <div class="container">
+          <img src="/thumbnail-girl.webp" alt="sundar" />
+          <div class="video-timeline">14:20</div>
+          <div class="video-info">
+            <div class="logo-image-container">
+              <img
+                class="logo-img"
+                src="/girl-logo.jpeg"
+                alt="channel-logo"
+              />
+            </div>
+            <div class="para-container">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="channel-name">Marques Brownlee</p>
+              <p class="video-stats">3.4M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+       <div class="main-container">
+        <div class="container">
+          <img src="./Youtube-image/sunder-pichai.webp" alt="sundar" />
+          <div class="video-timeline">14:20</div>
+          <div class="video-info">
+            <div class="logo-image-container">
+              <img
+                class="logo-img"
+                src="./Youtube-image/channel-1.jpeg"
+                alt="channel-logo"
+              />
+            </div>
+            <div class="para-container">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="channel-name">Marques Brownlee</p>
+              <p class="video-stats">3.4M views · 6 months ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

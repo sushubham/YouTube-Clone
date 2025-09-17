@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+    
+}
+
+.header{
+    display: flex;
+    width: 55px;
+    border: 1px solid black;
+}
+
+.left-section{
+    background-color: pink;
+    width: 300px;
+    display: flex;
+    flex: 1;
+}
+
+.right-section{
+    background-color: aquamarine;
+    width: 300px;
+}
+
+.middle-section{
+    background-color: blanchedalmond;
+    display: flex;
+    flex: 1;
+}
